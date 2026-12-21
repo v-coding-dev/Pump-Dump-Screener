@@ -33,7 +33,7 @@ PUMP DUMP Screener - Telegram-бот для фьючерсного рынка. �
 - График к сигналу и статистика сигналов
 - Кабинет, доступ, напоминания за 3, 2 и 1 день до окончания подписки
 - Реферальная программа и вывод средств
-- Тарифы: Скринер $20 / 31 день, Скринер+АТ $30 / 31 день, Скринер $50 / 365 дней, Скринер+АТ $80 / 365 дней
+- Тарифы настраиваются отдельно для скринера и для автоторговли
 - Оплата через CryptoBot
 - Автоторговля на Bybit, Binance и BingX: объём, плечо, Take Profit, Stop Loss, усреднения, защита, хеджирование, открытые позиции, история и статистика
 - Отдельные настройки автоторговли для каждой биржи
@@ -67,7 +67,7 @@ PUMP DUMP Screener is a Telegram bot for the futures market. It tracks sharp pri
 - Signal chart and signal statistics
 - Cabinet, access, and reminders 3, 2, and 1 day before the subscription ends
 - Referral program and withdrawals
-- Plans: Screener $20 / 31 days, Screener+AT $30 / 31 days, Screener $50 / 365 days, Screener+AT $80 / 365 days
+- Plans can be configured separately for the screener and for auto-trading
 - Payment via CryptoBot
 - Auto-trading on Bybit, Binance, and BingX: volume, leverage, Take Profit, Stop Loss, averaging, protection, hedging, open positions, history, and statistics
 - Separate auto-trading settings for each exchange
